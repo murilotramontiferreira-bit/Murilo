@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Storm - Bem-vindo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* CONFIGURAÇÕES GERAIS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        /* FUNDO ESCURO CENTRALIZADO */
+        body {
+            width: 100%;
+            height: 100vh;
+            background: radial-gradient(circle, #1a1a2e, #0f0f1a);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* CONTAINER DO TEXTO */
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* TÍTULO GAME STORM COM NEON SIMPLES */
+        .titulo {
+            font-size: 4.5rem;
+            font-weight: 900;
+            letter-spacing: 4px;
+            color: #ffffff;
+            text-shadow: 0 0 15px #00f3ff; /* Brilho azul simples */
+            margin-bottom: 10px;
+        }
+
+        /* TEXTO DE BOAS-VINDAS */
+        .subtitulo {
+            font-size: 1.2rem;
+            color: #8888a0;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
+        }
+
+        /* BOTÃO ENTRAR CLEAN */
+        .btn-entrar {
+            display: inline-block;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #00f3ff;
+            padding: 15px 40px;
+            border: 2px solid #00f3ff;
+            border-radius: 30px; /* Bordas arredondadas simples */
+            background: transparent;
+            transition: 0.3s ease;
+        }
+
+        /* EFEITO AO PASSAR O MOUSE */
+        .btn-entrar:hover {
+            background: #00f3ff;
+            color: #0f0f1a;
+            box-shadow: 0 0 20px #00f3ff;
+            transform: translateY(-3px);
+        }
+
+        /* CLIQUE DO BOTÃO */
+        .btn-entrar:active {
+            transform: translateY(0);
+        }
+
+        /* AJUSTE PARA CELULAR */
+        @media (max-width: 768px) {
+            .titulo { font-size: 2.8rem; }
+            .subtitulo { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <h1 class="titulo">GAME STORM</h1>
+        <p class="subtitulo">Seja bem-vindo ao próximo nível.</p>
+        
+        <a href="index.html" class="btn-entrar">ENTRAR</a>
+    </main>
+
+</body>
+</html>

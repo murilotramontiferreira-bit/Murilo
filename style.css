@@ -1,0 +1,2324 @@
+body {
+    background-image: url('img/vector-ceu-noturno-estrelado-fundo-gradiente-azul_921039-5925.png');
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.linkini {
+    background-color: var(--accent-color2);
+    position: fixed;
+    z-index: 1000;
+    font-size: 12px;
+    color: white;
+    padding: 2px;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+}
+
+:root {
+    --bg-dark: #171d25;
+    --accent-color: #7C3AED;
+    --accent-color2: #5B21B6;
+    --text-light: #ffffff;
+    --glass-bg: #171d25d2;
+    --bg-dark2: #242f3d;
+    --glass-bg2: #242f3dc1;
+
+
+    --green-discount: #4c8b2b;
+    --dark-bg: #1a1a1a;
+    --button-yellow: #f8d12e;
+    --text-gray: #a3a3a3;
+}
+
+
+
+.main-header {
+    width: 100%;
+    height: 60px;
+    background-color: var(--bg-dark);
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    z-index: 500;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+
+/* Efeito ao rolar a página */
+.main-header.scrolled {
+    height: 50px;
+    background-color: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    z-index: 500;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.main-header2 {
+    width: 100%;
+    height: 50px;
+    background-color: var(--bg-dark2);
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 70px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 8px;
+}
+
+
+.main-header2.scrolled {
+    height: 35px;
+    background-color: var(--glass-bg2);
+    backdrop-filter: blur(10px);
+    padding-bottom: 3px;
+    padding-bottom: 10px;
+}
+
+.container2 {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header2.color-change {
+    background-color: var(--glass-bg2);
+}
+
+/* Logo */
+.logo a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.776);
+    border-radius: 10px;
+    padding: 3px 5px;
+}
+
+.logo-text {
+    color: white;
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.logo img {
+    width: 30px;
+}
+
+.logo-text span {
+    color: var(--accent-color);
+}
+
+
+/* Menu de Navegação */
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-weight: 500;
+    transition: 0.3s;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+}
+
+.nav-menu ul li a:hover,
+.nav-menu ul li a.active {
+    color: var(--accent-color);
+}
+
+
+.search-box {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, #3a3f45, #2c3136);
+    border-radius: 6px;
+    padding: 5px 10px;
+    width: 250px;
+    height: 25px;
+}
+
+
+
+.search-box input {
+    flex: 1;
+    background: none;
+    border: none;
+    color: #ccc;
+    outline: none;
+    padding: 8px;
+    font-size: 14px;
+    width: 200px;
+}
+
+.search-box input::placeholder {
+    color: #aaa;
+}
+
+.search-box button {
+    background: var(--accent-color);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 25px;
+}
+
+.search-box button:hover {
+    background: var(--accent-color2);
+}
+
+.user-tools {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-icon {
+    position: relative;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: var(--accent-color);
+    color: #000;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.btn-login {
+    background-color: var(--accent-color);
+    color: #000;
+    padding: 8px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+    background: var(--accent-color2);
+}
+
+
+.line {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px;
+}
+
+
+
+.espaçoinv2 {
+    padding-bottom: 39px;
+    top: 0;
+    display: flex;
+    justify-content: center;
+}
+
+
+.game-card {
+    margin-top: 125px;
+    width: 850px;
+    height: 360px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    display: flex;
+    padding: 50px;
+    padding-top: 200px;
+
+}
+
+.card-content {
+    width: 100%;
+    z-index: 2;
+}
+
+.game-logo {
+    width: 350px;
+    margin-bottom: 40px;
+    display: block;
+}
+
+
+.price-container {
+    background-color: rgba(30, 30, 30, 0.9);
+    display: inline-flex;
+    align-items: center;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.discount-badge {
+    background-color: var(--green-discount);
+    color: #bef14b;
+    padding: 12px 16px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.price-details {
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.old-price {
+    color: var(--text-gray);
+    text-decoration: line-through;
+    font-size: 1.1rem;
+}
+
+.current-price {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+/* Botão de Carrinho */
+.add-to-cart {
+    display: block;
+    background: linear-gradient(to bottom, #f9f9f9 0%, #f8d12e 5%, #eebc1d 100%);
+    border: none;
+    padding: 8px 19px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a1a1a;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: filter 0.2s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.add-to-cart:hover {
+    filter: brightness(1.1);
+}
+
+.add-to-cart:active {
+    transform: translateY(1px);
+}
+
+
+.btn-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 105px;
+    height: 30px;
+
+    border: none;
+    border-radius: 40px;
+
+    padding-left: 12px;
+    padding-right: 0px;
+
+
+    background: linear-gradient(90deg, var(--accent-color), var(--accent-color2));
+
+    cursor: pointer;
+}
+
+
+
+/* TEXTO */
+.btn-options .texto {
+    color: #e5e5e5;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* CÍRCULO DA DIREITA */
+.btn-options .icone {
+    width: 30px;
+    height: 30px;
+
+    background-color: var(--accent-color2);
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* IMAGEM */
+.btn-options .icone img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    border-radius: 100%;
+}
+
+
+.purchase-section {
+    width: 40%;
+    height: 40%;
+}
+
+
+
+
+
+
+
+.bannerSwiper {
+    width: 850px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.bannerSwiper .swiper-slide {
+    display: flex;
+    justify-content: center;
+}
+
+.slide1 {
+    background-image: url("img/jogos/carrossel\ inicial\ -\ promo/red dead 2.png");
+}
+
+.slide2 {
+    background-image: url("img/jogos/carrossel\ inicial\ -\ promo/fc\ 26.png");
+}
+
+.slide3 {
+    background-image: url("img/jogos/carrossel\ inicial\ -\ promo/forza.png");
+}
+
+.slide4 {
+    background-image: url("img/jogos/carrossel\ inicial\ -\ promo/detroid.png");
+    border-radius: 5px;
+}
+
+.bannerSwiper .swiper-button-prev,
+.bannerSwiper .swiper-button-next {
+    color: white;
+
+}
+
+.bannerSwiper .swiper-pagination-bullet {
+    background: white;
+    opacity: 0.6;
+}
+
+.bannerSwiper .swiper-pagination-bullet-active {
+    opacity: 1;
+}
+
+
+.patroci-logo {
+    float: left;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 15px;
+    flex-grow: 1;
+}
+
+
+.patroci-logo img {
+    width: 150px;
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+   SEGUNDO CARROSSEL
+========================= */
+
+.games-showcase{
+    width:90%;
+    max-width:1400px;
+    margin:15px auto;
+}
+
+.games-tabs{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+
+.games-tab{
+    background:none;
+    border:none;
+    cursor:pointer;
+
+    font-size:20px;
+    font-weight:700;
+
+    color:#777;
+
+    padding-bottom:8px;
+
+    transition:.3s;
+}
+
+.games-tab.active{
+    color:#000;
+    border-bottom:3px solid #7C3AED;
+}
+
+.gamesSwiper{
+    width:100%;
+    overflow:hidden;
+}
+
+.games-grid{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:20px;
+    padding:10px;
+}
+
+/* =========================
+   CARDS DOS JOGOS
+========================= */
+
+.game-hover-card{
+    width:180px;
+    height:260px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    flex-shrink:0;
+
+    background:#111;
+}
+
+/* IMAGEM NORMAL */
+
+.normal-img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.35s ease;
+}
+
+/* BARRA INFERIOR */
+
+.card-preview{
+    position:absolute;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    height:40px;
+
+    background:rgba(0,0,0,.85);
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 10px;
+
+    z-index:5;
+}
+
+.preview-title{
+    font-size:12px;
+    font-weight:600;
+}
+
+.preview-discount{
+    color:#8fff5a;
+    font-weight:bold;
+}
+
+/* HOVER */
+
+.hover-panel{
+    position:absolute;
+    inset:0;
+
+    opacity:0;
+
+    transition:.35s ease;
+
+    z-index:10;
+}
+
+.hover-img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hover-info{
+    position:absolute;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    background:rgba(0,0,0,.9);
+
+    color:white;
+
+    padding:2px;
+}
+
+.hover-info h3{
+    font-size:15px;
+    margin-bottom:8px;
+}
+
+.price-box{
+    display:flex;
+    flex-direction:column;
+}
+
+.old-price{
+    color:#999;
+    text-decoration:line-through;
+    font-size:13px;
+}
+
+.new-price{
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.discount{
+    color:#8fff5a;
+    font-weight:bold;
+}
+
+.game-hover-card:hover{
+    width:320px;
+    z-index:100;
+}
+
+.game-hover-card:hover .hover-panel{
+    opacity:1;
+}
+
+.game-hover-card:hover .card-preview{
+    opacity:0;
+}
+
+.game-hover-card:hover .normal-img{
+    opacity:0;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1200px){
+
+    .games-grid{
+        flex-wrap:wrap;
+    }
+
+}
+
+@media(max-width:900px){
+
+    .games-tabs{
+        gap:20px;
+    }
+
+    .games-tab{
+        font-size:16px;
+    }
+
+    .game-hover-card{
+        width:150px;
+        height:220px;
+    }
+
+    .game-hover-card:hover{
+        width:260px;
+    }
+
+}
+ 
+
+
+
+/* ==========================================================================
+   1. CONTAINER PRINCIPAL E CARDS SUPERIORES (SWIPER)
+   ========================================================================== */
+
+/* Container Principal */
+/* ==========================================================================
+   1. CONTAINER PRINCIPAL E CARDS SUPERIORES (SWIPER)
+   ========================================================================== */
+
+/* Container Principal */
+.ordem_filter-main-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* Configuração do Swiper */
+.ordem_filter-swiper-container {
+    width: 100%;
+    padding: 20px 0 50px 0 !important; /* Aumentado o padding inferior para a paginação não sumir */
+    position: relative;
+    overflow: hidden;
+}
+
+/* O slide agora se adapta de forma inteligente */
+.ordem_filter-slide {
+    display: flex !important;
+    gap: 12px;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Estilização dos Cards Base */
+.ordem_filter-card {
+    flex: 1;
+    min-width: 0; /* REMOVIDO os 140px fixos que quebravam o layout */
+    height: 180px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, border 0.3s ease;
+    border: 2px solid transparent;
+    box-sizing: border-box;
+}
+
+/* Estado de card Selecionado/Ativo */
+.ordem_filter-card.ordem_filter-active {
+    border: 2px solid #ffffff;
+    transform: scale(0.98);
+}
+
+/* Imagem de Fundo do Card */
+.ordem_filter-card-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+/* Camada Dinâmica de Cores (Gradientes) */
+.ordem_filter-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Animação Hover */
+.ordem_filter-card:hover::before {
+    transform: translateY(100%);
+}
+
+/* Caixa com o título */
+.ordem_filter-card-title {
+    position: relative;
+    z-index: 3;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    text-align: center;
+    max-width: 85%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.ordem_filter-card:hover .ordem_filter-card-title {
+    transform: translateY(20px);
+}
+
+/* --- Injeção sequencial das cores --- */
+.ordem_filter-color-1::before { background: linear-gradient(155deg, rgba(0, 0, 0, 0.00) 15.03%, rgba(74, 14, 15, 0.45) 48.83%, rgba(61, 8, 9, 0.60) 84.73%), linear-gradient(135deg, rgba(0, 0, 0, 0.00) 9.72%, rgba(115, 11, 13, 0.26) 30.04%, rgba(238, 23, 27, 0.38) 51.69%, rgba(255, 0, 4, 0.50) 92.99%); }
+.ordem_filter-color-2::before { background: linear-gradient(155deg, rgba(0, 0, 0, 0.00) 15.03%, rgba(74, 55, 14, 0.45) 48.83%, rgba(61, 38, 8, 0.60) 84.73%), linear-gradient(135deg, rgba(0, 0, 0, 0.00) 9.72%, rgba(115, 75, 11, 0.26) 30.04%, rgba(238, 149, 23, 0.38) 51.69%, rgba(255, 94, 0, 0.50) 92.99%); }
+.ordem_filter-color-3::before { background: linear-gradient(155deg, rgba(0, 0, 0, 0.00) 15.03%, rgba(41, 143, 25, 0.45) 48.83%, rgba(86, 85, 33, 0.60) 84.73%), linear-gradient(135deg, rgba(0, 0, 0, 0.00) 9.72%, rgba(243, 240, 19, 0.26) 30.04%, rgba(124, 114, 178, 0.38) 51.69%, rgba(251, 255, 0, 0.50) 92.99%); }
+.ordem_filter-color-4::before { background: linear-gradient(155deg, rgba(0, 0, 0, 0.00) 15.03%, rgba(14, 59, 74, 0.45) 48.83%, rgba(88, 155, 165, 0.60) 84.73%), linear-gradient(135deg, rgba(0, 0, 0, 0.00) 9.72%, rgba(11, 74, 115, 0.26) 30.04%, rgba(23, 217, 238, 0.38) 51.69%, rgba(54, 159, 170, 0.50) 92.99%); }
+.ordem_filter-color-5::before { background: linear-gradient(155deg, rgba(0, 0, 0, 0.00) 15.03%, rgba(22, 14, 74, 0.45) 48.83%, rgba(20, 8, 61, 0.6) 84.73%), linear-gradient(135deg, rgba(0, 0, 0, 0) 9.72%, rgba(41, 16, 101, 0.26) 30.04%, rgba(90, 42, 221, 0.38) 51.69%, rgba(113, 38, 243, 0.5) 92.99%); }
+
+/* Customização dos botões do Swiper */
+.ordem_filter-swiper-next, .ordem_filter-swiper-prev {
+    color: #fff !important;
+    transform: scale(0.7);
+    top: 50% !important; /* Garante que fiquem centralizados na vertical */
+}
+.ordem_filter-swiper-pagination .swiper-pagination-bullet-active {
+    background: #fff !important;
+}
+
+/* ==========================================================================
+   2. GRID DE LISTAGEM DOS JOGOS
+   ========================================================================== */
+.ordem_filter-grid-jogos {
+    width: 100%;
+    margin-top: 30px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+.ordem_filter-grid-jogos .jogos-container {
+    display: contents;
+}
+.ordem_filter-jogo-card.ordem_filter-hidden {
+    display: none !important;
+}
+
+/* ==========================================================================
+   3. RESPONSIVIDADE (MEDIA QUERIES)
+   ========================================================================== */
+
+/* Quando a tela começa a apertar (Tablets) */
+@media (max-width: 992px) {
+    .ordem_filter-slide {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr); /* Faz os 5 cards virarem 3 em cima e 2 embaixo */
+        gap: 10px;
+    }
+    .ordem_filter-card {
+        height: 140px;
+    }
+    .ordem_filter-card-title {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+}
+
+/* Quando a tela fica bem pequena (Celulares) */
+@media (max-width: 600px) {
+    .ordem_filter-slide {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr); /* Faz os cards se organizarem em 2 por linha dentro do slide */
+        gap: 8px;
+    }
+    .ordem_filter-card {
+        height: 120px;
+    }
+    .ordem_filter-card-title {
+        font-size: 10px;
+        padding: 4px 6px;
+    }
+    .ordem_filter-grid-jogos {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 12px;
+    }
+}
+
+
+
+
+
+/* ... (Mantenha os estilos anteriores do container e cards) ... */
+
+/* Atualização do Container do Swiper para abrir espaço para as setas */
+.ordem_filter-swiper-container {
+    width: 100%;
+    padding: 10px 35px !important; /* Espaço nas laterais para abrigar as setas */
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* Estilização Customizada das Setas */
+.ordem_filter-swiper-btn-next,
+.ordem_filter-swiper-btn-prev {
+    color: #ffffff !important; /* Cor da seta (ajuste se seu site for muito claro) */
+    transform: translateY(-50%) scale(0.65); /* Reduz o tamanho padrão que é muito grande */
+    transition: opacity 0.3s ease, color 0.3s ease;
+    width: 25px !important;
+    height: 25px !important;
+}
+
+/* Posicionamento preciso nas bordas do container */
+.ordem_filter-swiper-btn-next {
+    right: 5px !important;
+}
+
+.ordem_filter-swiper-btn-prev {
+    left: 5px !important;
+}
+
+/* Efeito sutil ao passar o mouse nas setas */
+.ordem_filter-swiper-btn-next:hover,
+.ordem_filter-swiper-btn-prev:hover {
+    color: #cccccc !important;
+    opacity: 0.8;
+}
+
+/* Esconde as setas nativamente caso o carrossel chegue no limite (opcional do Swiper) */
+.swiper-button-disabled {
+    opacity: 0.2 !important;
+    cursor: auto !important;
+}
+
+
+
+/* Atualização das setas para cor preta */
+.ordem_filter-swiper-btn-next,
+.ordem_filter-swiper-btn-prev {
+    /* Define a cor preta */
+    color: #000000 !important; 
+    --swiper-navigation-color: #000000 !important;
+    
+    transform: translateY(-50%) scale(0.65);
+    transition: opacity 0.3s ease, color 0.3s ease;
+    width: 25px !important;
+    height: 25px !important;
+    
+    /* Opcional: Adiciona um leve brilho ou sombra se o fundo for escuro */
+    /* text-shadow: 0 0 2px rgba(255,255,255,0.5); */
+}
+
+/* Garante que o estado desabilitado também fique visível (ex: cinza escuro) */
+.swiper-button-disabled {
+    color: #555555 !important;
+    opacity: 0.5 !important;
+}
+
+
+
+.add-cart-btn{
+    margin-top:10px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+
+    width:100px;
+    height:34px;
+
+    border:none;
+    border-radius:6px;
+
+    background:linear-gradient(
+        135deg,
+        #2ecc71,
+        #27ae60
+    );
+
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+}
+
+.add-cart-btn:hover{
+    transform:translateY(-2px);
+
+    background:linear-gradient(
+        135deg,
+        #39d67d,
+        #2ecc71
+    );
+
+    box-shadow:0 4px 12px rgba(46,204,113,.35);
+}
+
+.add-cart-btn:active{
+    transform:scale(.97);
+}
+
+.home_section_title {
+    padding-left: 80px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: clamp(1rem, 1.75cqi, 1.5rem);
+    font-family: "Motiva Sans", Sans-serif;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Container que envolve todos os cards filtráveis */
+.jogos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* O wrapper do seu filtro */
+.ordem_filter-jogo-card {
+    display: flex;
+    height: 100%;
+}
+
+/* O Card do Jogo em si */
+.jogo-card {
+    background-color: #1b2838; /* Tom escuro estilo Steam */
+    color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.jogo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Badge de Desconto */
+.badge-desconto {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #a34cff; /* Roxo moderno, ou use #4c6b22 para o verde Steam */
+    color: #fff;
+    padding: 5px 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+/* Imagem do Jogo */
+.jogo-imagem {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+}
+
+.jogo-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.jogo-card:hover .jogo-imagem img {
+    transform: scale(1.05);
+}
+
+/* Informações do Card */
+.jogo-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+.jogo-titulo {
+    font-size: 1.1rem;
+    margin: 0 0 10px 0;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Tags de Gênero dentro do card */
+.jogo-generos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.jogo-generos span {
+    background-color: rgba(255, 255, 255, 0.1);
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    color: #b8b6b4;
+    text-transform: capitalize;
+}
+
+/* Caixa de Preços */
+.jogo-preco-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.preco-antigo {
+    font-size: 0.9rem;
+    color: #85888c;
+    text-decoration: line-through;
+}
+
+.preco-novo {
+    font-size: 1.2rem;
+    color: #66bb6a; /* Verde para destacar o preço novo */
+    font-weight: bold;
+}
+
+/* Botão Adicionar ao Carrinho */
+.btn-carrinho {
+    background-color: #107c41; /* Verde Xbox/Gaming bem bonito */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-carrinho:hover {
+    background-color: #169e53;
+}
+
+.btn-carrinho:active {
+    transform: scale(0.98);
+}
+
+
+/* ==========================================================================
+   RESPONSIVO — MEDIA QUERIES
+   ========================================================================== */
+
+/* ---------- Mobile pequeno (≤ 480px) ---------- */
+@media (max-width: 480px) {
+
+    /* Header principal */
+    .main-header {
+        height: 45px;
+        top: 16px;
+    }
+
+
+
+    .main-header.scrolled {
+        height: 38px;
+    }
+
+
+
+    /* Container */
+    .container,
+    .container2 {
+        width: 95%;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    /* Logo menor */
+    .logo img { width: 22px; }
+    .logo-text { font-size: 1.1rem; }
+
+    /* Oculta menu e search no mobile — exibe só logo + ícones */
+    .nav-menu { display: none; }
+
+    .search-box {
+        width: 100%;
+        margin-top: 4px;
+    }
+
+    /* Banner / carrossel principal */
+    .bannerSwiper,
+    .game-card {
+        width: 100%;
+        min-height: 220px;
+        height: auto;
+        margin-top: 80px;
+        padding: 20px 15px 80px;
+    }
+
+    .game-logo { width: 180px; margin-bottom: 20px; }
+
+    .discount-badge { font-size: 18px; }
+    .current-price { font-size: 1.2rem; }
+
+    /* Cards hover (segundo carrossel) */
+    .game-hover-card {
+        width: 130px;
+        height: 190px;
+    }
+
+    .game-hover-card:hover {
+        width: 220px;
+    }
+
+    .games-tabs { gap: 14px; }
+    .games-tab { font-size: 14px; }
+
+    /* Grid de jogos (filtro) */
+    .ordem_filter-carrosseis-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .ordem_filter-grid-jogos {
+        grid-template-columns: 1fr;
+    }
+
+    .jogos-container {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    /* Botão options */
+    .btn-options {
+        width: 110px;
+        font-size: 14px;
+    }
+
+    /* Patrocinador */
+    .patroci-logo img { width: 130px; }
+}
+
+/* ---------- Mobile / Tablet pequeno (481px – 768px) ---------- */
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .main-header { top: 18px; }
+
+
+    .container,
+    .container2 { width: 92%; }
+
+    /* Menu compacto */
+    .nav-menu ul { gap: 16px; }
+    .nav-menu ul li a { font-size: 0.8rem; }
+
+    .search-box { width: 200px; }
+
+    /* Banner */
+    .bannerSwiper,
+    .game-card {
+        width: 100%;
+        height: auto;
+        min-height: 260px;
+        margin-top: 90px;
+        padding: 20px 20px 70px;
+    }
+
+    .game-logo { width: 220px; margin-bottom: 25px; }
+
+    /* Cards hover */
+    .game-hover-card {
+        width: 145px;
+        height: 210px;
+    }
+
+    .game-hover-card:hover { width: 260px; }
+
+    .games-tabs { gap: 20px; }
+    .games-tab { font-size: 16px; }
+
+    /* Grid de jogos */
+    .ordem_filter-carrosseis-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ordem_filter-grid-jogos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .jogos-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 15px;
+    }
+
+    .patroci-logo img { width: 160px; }
+}
+
+/* ---------- Tablet / Desktop médio (769px – 1199px) ---------- */
+@media (min-width: 769px) and (max-width: 1199px) {
+
+    .container,
+    .container2 { width: 92%; }
+
+    .nav-menu ul { gap: 20px; }
+    .nav-menu ul li a { font-size: 0.85rem; }
+
+    .search-box { width: 220px; }
+
+    /* Banner */
+    .bannerSwiper,
+    .game-card {
+        width: 100%;
+        max-width: 700px;
+        height: auto;
+        min-height: 300px;
+    }
+
+    .game-logo { width: 260px; }
+
+    /* Cards hover */
+    .game-hover-card {
+        width: 155px;
+        height: 230px;
+    }
+
+    .game-hover-card:hover { width: 280px; }
+
+    /* Grid de jogos */
+    .ordem_filter-grid-jogos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .jogos-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ---------- Desktop largo (≥ 1200px) — já é o padrão, apenas ajustes finos ---------- */
+@media (min-width: 1200px) {
+
+    .game-hover-card { width: 180px; height: 260px; }
+    .game-hover-card:hover { width: 320px; }
+
+    .ordem_filter-grid-jogos {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+}
+
+/* ---------- Utilitário: remove hover-expand em touch ---------- */
+@media (hover: none) {
+    .game-hover-card:hover {
+        width: 180px;
+    }
+
+    .game-hover-card:hover .hover-panel { opacity: 0; }
+    .game-hover-card:hover .card-preview { opacity: 1; }
+    .game-hover-card:hover .normal-img { opacity: 1; }
+}
+
+/* ---------- Mobile muito pequeno (≤ 320px) ---------- */
+@media (max-width: 320px) {
+
+    /* Barra de aviso no topo */
+    .linkini {
+        font-size: 10px;
+        padding: 2px 5px;
+    }
+
+    /* Headers */
+    .main-header {
+        height: 40px;
+        top: 14px;
+    }
+
+
+
+    .main-header.scrolled {
+        height: 34px;
+    }
+
+
+
+    /* Container */
+    .container,
+    .container2 {
+        width: 98%;
+        flex-wrap: wrap;
+        gap: 4px;
+        justify-content: space-between;
+    }
+
+    /* Logo bem compacto */
+    .logo img { width: 18px; }
+    .logo-text { font-size: 0.9rem; letter-spacing: 0px; }
+    .logo a { padding: 3px 6px; border-radius: 6px; }
+
+    /* Oculta menu e search */
+    .nav-menu { display: none; }
+    .search-box { display: none; }
+
+    /* Ícones do usuário menores */
+    .user-tools { gap: 8px; }
+    .btn-login {
+        padding: 5px 10px;
+        font-size: 0.75rem;
+    }
+
+    /* Banner / carrossel principal */
+    .bannerSwiper,
+    .game-card {
+        width: 100%;
+        min-height: 180px;
+        height: auto;
+        margin-top: 70px;
+        padding: 12px 10px 60px;
+        border-radius: 4px;
+    }
+
+    .game-logo {
+        width: 140px;
+        margin-bottom: 14px;
+    }
+
+    /* Preço */
+    .price-container { flex-direction: column; border-radius: 4px; }
+    .discount-badge { font-size: 14px; padding: 6px 10px; }
+    .price-details { padding: 6px 12px; }
+    .old-price { font-size: 0.85rem; }
+    .current-price { font-size: 1rem; }
+
+    /* Botão carrinho do banner */
+    .add-to-cart {
+        font-size: 10px;
+        padding: 6px 12px;
+    }
+
+    /* Botão options */
+    .btn-options {
+        width: 90px;
+        height: 26px;
+        padding-left: 12px;
+    }
+
+    .btn-options .texto { font-size: 13px; }
+    .btn-options .icone { width: 26px; height: 26px; }
+    .btn-options .icone img { width: 15px; height: 15px; }
+
+    /* Segundo carrossel — tabs */
+    .games-tabs { gap: 10px; }
+    .games-tab { font-size: 12px; }
+
+    /* Cards hover (segundo carrossel) */
+    .game-hover-card {
+        width: 110px;
+        height: 160px;
+    }
+
+    .game-hover-card:hover { width: 180px; }
+
+    .preview-title { font-size: 10px; }
+    .hover-info h3 { font-size: 12px; }
+    .new-price { font-size: 16px; }
+    .old-price { font-size: 11px; }
+
+    /* Grid filtro — carrosseis */
+    .ordem_filter-carrosseis-wrapper {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .ordem_filter-btn-card {
+        height: 120px;
+    }
+
+    .ordem_filter-titulo-caixa {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+
+    /* Search do filtro */
+    .ordem_filter-search-box input {
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    /* Grid de jogos */
+    .ordem_filter-grid-jogos {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .jogos-container {
+        grid-template-columns: 1fr;
+        padding: 8px;
+        gap: 12px;
+    }
+
+    /* Card de jogo */
+    .jogo-imagem { height: 140px; }
+
+    .jogo-titulo { font-size: 0.95rem; }
+
+    .jogo-generos span { font-size: 0.65rem; padding: 2px 6px; }
+
+    .preco-novo { font-size: 1rem; }
+    .preco-antigo { font-size: 0.8rem; }
+
+    .btn-carrinho {
+        font-size: 0.8rem;
+        padding: 8px 10px;
+    }
+
+    /* Patrocinador */
+    .patroci-logo img { width: 100px; }
+
+    /* Título de seção */
+    .home_section_title {
+        font-size: 0.9rem;
+        padding-left: 10px;
+    }
+
+    /* Setas do swiper filtro */
+    .ordem_filter-swiper-btn-next,
+    .ordem_filter-swiper-btn-prev {
+        transform: translateY(-50%) scale(0.5);
+    }
+}
+
+
+
+
+/* ⚠️ ESSA LINHA É OBRIGATÓRIA PARA O SCRIPT FUNCIONAR */
+.oculto-por-limite {
+    display: none !important;
+}
+
+/* Estilização da área do texto e dos botões */
+.controle-jogos-wrapper {
+    text-align: center;
+    margin: 30px auto;
+    width: 100%;
+}
+
+.controle-jogos-wrapper p {
+    font-size: 16px;
+    color: #ffffff; /* Ajuste para a cor do seu texto */
+    margin-bottom: 15px;
+}
+
+.controle-jogos-wrapper p span {
+    font-weight: bold;
+    color: #ffcc00; /* Cor de destaque para os números (ex: amarelo/laranja) */
+}
+
+/* Estilo padrão para os dois botões */
+.btn-jogos {
+    background-color: #007bff; /* Cor de fundo do botão */
+    color: #ffffff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.btn-jogos:hover {
+    background-color: #0056b3; /* Cor ao passar o mouse */
+}
+
+
+
+/* login */
+/* Fundo escuro transparente e efeito Blur bloqueando o site */
+.login-ini-overlay {
+  display: none; /* Escondido por padrão */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(10, 10, 15, 0.7); /* Fundo escuro */
+  backdrop-filter: blur(8px); /* Efeito de desfoque no fundo */
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 9999; /* Garante que fica por cima de TUDO */
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Caixa central do Modal */
+.login-ini-modal-box {
+  background-color: #1a1a24; /* Tom escuro combinando com seu site */
+  border: 1px solid #3b3b4f;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px; /* Largura ideal */
+  padding: 30px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  box-sizing: border-box;
+  animation: loginIniFadeIn 0.3s ease-out;
+}
+
+/* Animaçãozinha para abrir suave */
+@keyframes loginIniFadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Botão de fechar (X) no canto direito */
+.login-ini-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 28px;
+  cursor: pointer;
+  transition: color 0.2s;
+  line-height: 1;
+}
+.login-ini-close-btn:hover {
+  color: #fff;
+}
+
+/* Título */
+.login-ini-titulo {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 22px;
+}
+
+/* Layout do Formulário */
+.login-ini-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Container do Avatar de Foto */
+.login-ini-avatar-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.login-ini-avatar-label {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: #2a2a3a;
+  border: 2px dashed #6200ea; /* Roxo combinando com seu site */
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: border-color 0.2s;
+}
+.login-ini-avatar-label:hover {
+  border-color: #9d4edd;
+}
+#login-ini-preview-foto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.login-ini-avatar-hint {
+  color: #fff;
+  font-size: 10px;
+  text-align: center;
+  font-family: sans-serif;
+}
+.login-ini-input-hidden {
+  display: none;
+}
+
+/* Grupos de Inputs */
+.login-ini-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.login-ini-label {
+  color: #ccc;
+  font-size: 13px;
+  font-family: sans-serif;
+}
+.login-ini-input {
+  background-color: #12121a;
+  border: 1px solid #3b3b4f;
+  border-radius: 6px;
+  color: #fff;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.login-ini-input:focus {
+  border-color: #6200ea; /* Roxo focado */
+}
+
+/* Botão de enviar estilo GameStorm */
+.login-ini-btn-enviar {
+  background-color: #6200ea; /* Roxo do seu botão */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+.login-ini-btn-enviar:hover {
+  background-color: #7b2cbf;
+}
+
+/* Responsividade para celulares bem pequenos */
+@media (max-width: 480px) {
+  .login-ini-modal-box {
+    padding: 20px;
+  }
+}
+
+
+
+/* anuncio */
+/* Estilização do Container/Card */
+.anun-card-anuncio {
+    position: relative; /* Necessário para posicionar o botão 'X' dentro dele */
+    max-width: 750px;   /* Largura máxima do card */
+    margin: 30px auto;  /* Centraliza na tela e dá espaço acima/abaixo */
+    padding: 20px;
+    background-color: #1a1a1a; /* Cor de fundo do card */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    display: block;     /* Começa visível no fluxo do site */
+}
+
+/* Estilização da imagem/GIF dentro do card */
+.anun-card-gif {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    vertical-align: middle;
+}
+
+/* Estilização do Botão Fechar (posicionado no canto superior direito do card) */
+#anun-btn-fechar-card {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #ff3b30;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    line-height: 22px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    transition: transform 0.2s, background 0.2s;
+}
+
+#anun-btn-fechar-card:hover {
+    background-color: #d32f2f;
+    transform: scale(1.1); /* Dá um leve zoom ao passar o mouse */
+}
+
+
+/* hub final */
+.hub_final-footer {
+  --hub-bg-color: #0d141c;       /* Cor corrigida para casar com o seu print */
+  --hub-text-main: #8f98a0;      
+  --hub-text-title: #ffffff;     
+  --hub-text-hover: #b470ff;     /* Um roxo sutil no hover para combinar com sua loja */
+  --hub-copyright-color: #61686d;
+
+  background-color: var(--hub-bg-color);
+  color: var(--hub-text-main);
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 60px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Força os dois lados a ficarem lado a lado de verdade */
+.hub_final-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+/* Lado Esquerdo */
+.hub_final-info-section {
+  flex: 1;
+  min-width: 320px;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+}
+
+.hub_final-logos {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.hub_final-logo-storm {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.hub_final-logo-voxel {
+  font-size: 12px;
+  font-weight: bold;
+  color: #0d141c;
+  background-color: #ffffff;
+  padding: 3px 8px;
+  border-radius: 3px;
+  letter-spacing: 1px;
+}
+
+.hub_final-copyright {
+  margin: 0 0 20px 0;
+  font-size: 12px;
+  color: var(--hub-copyright-color);
+  text-align: left;
+}
+
+/* Container de Ícones Sociais corrigido */
+.hub_final-social-icons {
+  display: flex;
+  gap: 16px;
+  margin-top: 5px;
+}
+
+.hub_final-social-link {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+}
+
+.hub_final-icon {
+  width: 100%;
+  height: 100%;
+  fill: var(--hub-text-main);
+  transition: fill 0.2s ease;
+}
+
+.hub_final-social-link:hover .hub_final-icon {
+  fill: #ffffff; /* Fica branco nítido ao passar o mouse */
+}
+
+/* Lado Direito (As 4 colunas de Links) */
+.hub_final-links-section {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.hub_final-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.hub_final-title {
+  color: var(--hub-text-title);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin: 0 0 15px 0;
+}
+
+.hub_final-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hub_final-list li {
+  margin-bottom: 10px;
+}
+
+.hub_final-link {
+  color: var(--hub-text-main);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.hub_final-link:hover {
+  color: var(--hub-text-hover);
+}
+
+/* Responsivo para celular */
+@media (max-width: 900px) {
+  .hub_final-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .hub_final-links-section {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+}
+
+
+/* ==========================================================================
+   MUDANÇA DE LAYOUT PARA TELAS MENORES QUE 720PX
+   ========================================================================== */
+
+/* Mantemos a regra de transição suave a partir de 992px */
+@media (max-width: 992px) {
+    .game-card {
+        aspect-ratio: auto !important; 
+        width: 100%;
+        height: calc(20vw + 120px) !important; 
+        max-height: 320px;
+        min-height: 240px !important;
+        padding: 20px !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        background-position: left center !important; 
+    }
+    
+    .game-logo {
+        width: 160px !important;
+        margin-bottom: 10px !important;
+    }
+}
+
+/* O SEU NOVO AJUSTE: Quando a tela for menor que 720px */
+@media (max-width: 720px) {
+    .game-card {
+        /* Desce todo o bloco de conteúdo um pouco mais reduzindo o padding inferior */
+        padding-bottom: 10px !important; 
+        padding-top: 10px !important;
+        min-height: 220px !important;
+    }
+
+    /* Faz a logo ficar menor e dar mais respiro para o container achatado */
+    .game-logo {
+        width: 140px !important;
+        margin-bottom: 5px !important;
+    }
+
+    /* Transforma a seção em uma linha horizontal e inverte a ordem */
+    .purchase-section {
+        max-width: 100% !important;
+        display: flex !important;
+        flex-direction: row-reverse !important; /* Move o botão para a esquerda e o preço para a direita */
+        align-items: center !important; /* Alinha o botão e o preço verticalmente no centro */
+        justify-content: space-between !important; /* Joga um para cada lado */
+        gap: 10px !important;
+        width: 100% !important;
+    }
+
+    /* Ajusta o botão para não ocupar a tela toda mais, já que agora ele divide espaço com o preço */
+    .add-to-cart {
+        width: auto !important;
+        flex: 1; /* Faz o botão ocupar o espaço restante na esquerda */
+        max-width: 180px; /* Limita o tamanho do botão para não esmagar o preço */
+        padding: 8px 12px !important;
+        font-size: 11px !important;
+        order: 1; /* Força o botão a vir primeiro na esquerda */
+    }
+
+    /* Ajusta o container do preço */
+    .price-container {
+        margin-bottom: 0 !important; /* Remove a margem antiga que jogava o botão para baixo */
+        order: 2; /* Força o preço a ir para a direita */
+        background-color: rgba(30, 30, 30, 0.95);
+    }
+
+    .discount-badge {
+        font-size: 16px !important;
+        padding: 6px 10px !important;
+    }
+
+    .current-price {
+        font-size: 1.1rem !important;
+    }
+
+    .old-price {
+        font-size: 0.8rem !important;
+    }
+}
+
+/* Ajuste fino para celulares muito pequenos */
+@media (max-width: 480px) {
+    .game-card {
+        margin-top: 75px !important;
+        height: calc(25vw + 110px) !important;
+        min-height: 190px !important;
+        padding: 10px !important;
+        padding-bottom: 8px !important; /* Desce o preço e botão quase no limite do card */
+    }
+    
+    .game-logo {
+        width: 110px !important;
+    }
+
+    .discount-badge {
+        font-size: 14px !important;
+        padding: 4px 8px !important;
+    }
+
+    .current-price {
+        font-size: 1rem !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================================
+   AJUSTES FINOS: RESPONSIVIDADE FLUIDA (MOBILE ≤ 480PX)
+   ========================================================================== */
+@media (max-width: 480px) {
+
+    /* Alinhamento básico e travas das barras */
+    .main-header {
+        height: 50px !important;
+        top: 16px !important;
+    }
+
+    .main-header2 {
+        top: 66px !important;
+        height: 45px !important;
+    }
+
+    .container, .container2 {
+        width: 95% !important;
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        gap: 4px !important;
+    }
+
+    /* 1. RETORNO DO FUNDO BRANCO ADAPTADO PARA O MOBILE */
+    .logo a {
+        display: flex !important;
+        align-items: center !important;
+        gap: 3px !important;
+        padding: 2px 4px !important;
+        background-color: rgba(255, 255, 255, 0.85) !important; /* Fundo branco sutil de volta */
+        border-radius: 6px !important; /* Cantos arredondados bonitinhos */
+        max-width: 105px !important; 
+    }
+
+    /* 2. AJUSTE DO ESCUDO DO "G" (id="logo-img") */
+    .logo img#logo-img { 
+        width: 15px !important; /* Diminuído para equilibrar perfeitamente no mobile */
+        height: auto !important;
+        max-width: 15px !important;
+    }
+
+    /* 3. AJUSTE DA ESCRITA "GAMESTORM" */
+    .logo img[style*="width: 180px;"] { 
+        width: 70px !important; /* Trava o tamanho da escrita para caber no fundo branco */
+        height: auto !important;
+    }
+
+    /* 4. DIMINUIÇÃO DO CARRINHO E BADGE */
+    .cart-icon {
+        font-size: 1rem !important; /* Diminui o tamanho do ícone do carrinho */
+    }
+
+    .badge {
+        top: -6px !important;
+        right: -6px !important;
+        font-size: 0.6rem !important; /* Badge de itens menor */
+        padding: 1px 4px !important;
+    }
+
+    /* Patrocínio ao lado */
+    .patroci-logo {
+        padding-top: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        max-width: 65px !important;
+    }
+
+    .patroci-logo img { 
+        width: 100% !important;
+        max-width: 60px !important;
+        height: auto !important;
+    }
+
+    /* Botão Entrar compacto */
+    .btn-options {
+        width: 68px !important;
+        height: 22px !important;
+        padding-left: 5px !important;
+        padding-right: 0px !important;
+        flex-shrink: 0 !important;
+    }
+
+    .btn-options .texto { 
+        font-size: 10px !important; 
+        letter-spacing: 0px !important;
+    }
+
+    .btn-options .icone { 
+        width: 20px !important; 
+        height: 20px !important; 
+    }
+
+    .btn-options .icone img { 
+        width: 12px !important; 
+        height: 12px !important; 
+    }
+
+    /* Caixa de busca na segunda barra */
+    .search-box {
+        width: 100% !important;
+        height: 28px !important;
+        margin-top: 0px !important;
+    }
+}
+
+
+
+
+
+/* ==========================================================================
+   1. CORREÇÃO DA BARRA (Para não sumir para a direita e encolher fluido)
+   ========================================================================== */
+.main-header2 {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.container2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px; /* Ou o limite máximo que você desejar */
+    margin: 0 auto;
+    padding: 0 15px; /* Evita que encoste nas bordas da tela */
+    box-sizing: border-box;
+    flex-wrap: nowrap; /* Impede que quebre feio antes da hora */
+}
+
+/* Garante que a barra de pesquisa encolha dinamicamente */
+.search-box {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    max-width: 200px; /* Impede que ela fique gigante em telas grandes */
+    margin-left: 20px;
+}
+
+.ordem_filter-search-box {
+    width: 100%;
+}
+
+.ordem_filter-search-box input {
+    width: 100%; /* O input vai seguir o tamanho do container */
+    box-sizing: border-box;
+}
+
+/* Menu no modo desktop */
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 15px; /* Espaçamento entre os botões */
+}
+
+/* Esconde os controles do menu mobile no desktop */
+.menu-toggle-input,
+.menu-toggle-label {
+    display: none;
+}
+
+/* ==========================================================================
+   2. MEDIA QUERY (Abaixo de 720px - O Comportamento que você pediu)
+   ========================================================================== */
+@media (max-width: 720px) {
+    
+    /* Faz o container se comportar bem em telas menores */
+    .container2 {
+        position: relative;
+    }
+
+    /* Mostra a seta ao lado do menu */
+    .menu-toggle-label {
+        display: inline-block;
+        cursor: pointer;
+        padding: 5px 10px;
+        font-size: 16px;
+        user-select: none;
+        order: 2; /* Garante que fique depois do "Loja" */
+    }
+
+    /* Esconde o input checkbox */
+    .menu-toggle-input {
+        display: none;
+    }
+
+    /* Transforma a lista em um menu vertical absoluto */
+    .nav-menu ul {
+        display: flex;
+        flex-direction: column;
+        top: 100%; /* Aparece logo abaixo da barra */
+        left: 15px;
+        background-color: #333; /* Troque pela cor de fundo do seu menu */
+        padding: 10px;
+        border-radius: 4px;
+        box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+        z-index: 10;
+        gap: 10px;
+    }
+
+    /* REGRA PRINCIPAL: Esconde todos os links, MENOS o ativo (Loja) */
+    .nav-menu ul li:not(:has(.active)) {
+        display: none;
+    }
+
+    /* Traz o link "Loja" para fora do fluxo do menu dropdown para fixá-lo na barra */
+    .nav-menu ul li:has(.active) {
+        position: relative;
+        order: 1;
+    }
+
+    /* --- QUANDO O BOTÃO FOR CLICADO (CHECKED) --- */
+
+    /* 1. Muda a seta de ↓ para → */
+    .menu-toggle-input:checked ~ .menu-toggle-label {
+        transform: rotate(90deg); /* Faz a seta virar para o lado → */
+        display: inline-block;
+    }
+
+    /* 2. Mostra os outros botões (Novidades, Categorias, Suporte) */
+    .menu-toggle-input:checked ~ ul li:not(:has(.active)) {
+        display: block;
+    }
+}
+
+
+.colortextobranco{
+color: white;   
+}
+
+
+
+
+
+
+
